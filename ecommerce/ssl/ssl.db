@@ -1,0 +1,102 @@
+--- 
+files: 
+  certificate: 
+    autodiscover_dakulonline_com_c7be1_a575d_1752156805_d6b43dbb69caf54dec95878e9ab8a2bb: 
+      created: '1744384319'
+      domains: 
+        - autodiscover.dakulonline.com
+        - cpanel.dakulonline.com
+        - cpcalendars.dakulonline.com
+        - cpcontacts.dakulonline.com
+        - dakulonline.com
+        - mail.dakulonline.com
+        - webdisk.dakulonline.com
+        - webmail.dakulonline.com
+        - www.dakulonline.com
+      ecdsa_curve_name: ~
+      ecdsa_public: ~
+      friendly_name: Cert for “dakulonline.com” 1744384319.0
+      id: autodiscover_dakulonline_com_c7be1_a575d_1752156805_d6b43dbb69caf54dec95878e9ab8a2bb
+      is_self_signed: 0
+      issuer.commonName: R11
+      issuer.organizationName: Let's Encrypt
+      key_algorithm: rsaEncryption
+      modulus: c7be1422be35a43567bb2a1985bbeb8752d5d7e5a2e98e7c7da7f95aa7f52ee249066e644e829a63c7f714e6792dd6e202537ffd611ae213d0a4377bb7cd0f98abc78b873f9469053672618f66f96f278d06ce6bc58e5c487f70e251082a6dba4cdfa373ad08537ea82b7841e5c65ec7c6981660f3936b7404eb866c7fa0ea24f97f860d6764438e6f884df6ea6c0517cffcc83cc5e0d7159f1b105711f691a3edb1a31ac1dd6aff629ce513d19aa117f14d028cb99c166e303670e94d25fa5bef9a3e372dd2abe4c0a4668da0bbdac41058027626148e5fe2c0d5b31de65cd619bb19d354f96ba63afd97685746a271428dce8b047c0e7c4122482f6d1a575d
+      modulus_length: 2048
+      not_after: '1752156805'
+      not_before: '1744380806'
+      serial: 06131ec4ff73258bafe1ee8f799560ab56ba
+      signature_algorithm: sha256WithRSAEncryption
+      subject.commonName: autodiscover.dakulonline.com
+      validation_type: dv
+    dakulonline_com_b1ba2_23325_1775915173_660e0ad37b97fc13466f601ed15b87c4: 
+      created: '1744379173'
+      domains: 
+        - dakulonline.com
+        - mail.dakulonline.com
+        - www.dakulonline.com
+        - cpanel.dakulonline.com
+        - webmail.dakulonline.com
+        - webdisk.dakulonline.com
+        - cpcontacts.dakulonline.com
+        - cpcalendars.dakulonline.com
+        - autodiscover.dakulonline.com
+      ecdsa_curve_name: ~
+      ecdsa_public: ~
+      friendly_name: Cert for “dakulonline.com”
+      id: dakulonline_com_b1ba2_23325_1775915173_660e0ad37b97fc13466f601ed15b87c4
+      is_self_signed: 1
+      issuer.commonName: dakulonline.com
+      issuer.organizationName: ~
+      key_algorithm: rsaEncryption
+      modulus: b1ba2c75fe3c608ace72f43cfc98a9daf80fb11bd051ad15d936e2b614681e833f6407564a09217116bf7b971230ca27e0577a350e469dfe6da979b42d41a43efb6d451ea2a4b00bf4c0a0d085435ea8ef3849bb86639eb8d4223da2f54cf7746c178ba3cf99074e111629aacb5d05bb04dd4cadba2e5804aa0569c24c7778f062b23478f97b35d88a1f611faaf0b756a113a07b3780fc15573f9aabace7e4aef0e48c922ac398cb315ea3a33ec4a90ca6eb5cdac03b6cb77e653b34827fc6c20d630f03b436e53fffad2d0d897840828110eebeef380b514cf2ba46d9390a8447ee4ed80729447d50021f4251fb3130bace1afcf09999fd10cf1d9e9c623325
+      modulus_length: 2048
+      not_after: '1775915173'
+      not_before: '1744379173'
+      serial: 3168b653
+      signature_algorithm: sha256WithRSAEncryption
+      subject.commonName: dakulonline.com
+      validation_type: ~
+  key: 
+    b1ba2_23325_3c51027bbf5f44310edaaec61416efa1: 
+      created: '1744379173'
+      ecdsa_curve_name: ~
+      ecdsa_public: ~
+      friendly_name: Key for “dakulonline.com”
+      id: b1ba2_23325_3c51027bbf5f44310edaaec61416efa1
+      key_algorithm: rsaEncryption
+      modulus: b1ba2c75fe3c608ace72f43cfc98a9daf80fb11bd051ad15d936e2b614681e833f6407564a09217116bf7b971230ca27e0577a350e469dfe6da979b42d41a43efb6d451ea2a4b00bf4c0a0d085435ea8ef3849bb86639eb8d4223da2f54cf7746c178ba3cf99074e111629aacb5d05bb04dd4cadba2e5804aa0569c24c7778f062b23478f97b35d88a1f611faaf0b756a113a07b3780fc15573f9aabace7e4aef0e48c922ac398cb315ea3a33ec4a90ca6eb5cdac03b6cb77e653b34827fc6c20d630f03b436e53fffad2d0d897840828110eebeef380b514cf2ba46d9390a8447ee4ed80729447d50021f4251fb3130bace1afcf09999fd10cf1d9e9c623325
+      modulus_length: 2048
+    c7be1_a575d_bc4d44d6f150cab3717c9cd9a42b91c4: 
+      created: '1744384319'
+      ecdsa_curve_name: ~
+      ecdsa_public: ~
+      friendly_name: Key for “dakulonline.com” 1744384319.0
+      id: c7be1_a575d_bc4d44d6f150cab3717c9cd9a42b91c4
+      key_algorithm: rsaEncryption
+      modulus: c7be1422be35a43567bb2a1985bbeb8752d5d7e5a2e98e7c7da7f95aa7f52ee249066e644e829a63c7f714e6792dd6e202537ffd611ae213d0a4377bb7cd0f98abc78b873f9469053672618f66f96f278d06ce6bc58e5c487f70e251082a6dba4cdfa373ad08537ea82b7841e5c65ec7c6981660f3936b7404eb866c7fa0ea24f97f860d6764438e6f884df6ea6c0517cffcc83cc5e0d7159f1b105711f691a3edb1a31ac1dd6aff629ce513d19aa117f14d028cb99c166e303670e94d25fa5bef9a3e372dd2abe4c0a4668da0bbdac41058027626148e5fe2c0d5b31de65cd619bb19d354f96ba63afd97685746a271428dce8b047c0e7c4122482f6d1a575d
+      modulus_length: 2048
+indexes: 
+  certificate: 
+    modulus: 
+      b1ba2c75fe3c608ace72f43cfc98a9daf80fb11bd051ad15d936e2b614681e833f6407564a09217116bf7b971230ca27e0577a350e469dfe6da979b42d41a43efb6d451ea2a4b00bf4c0a0d085435ea8ef3849bb86639eb8d4223da2f54cf7746c178ba3cf99074e111629aacb5d05bb04dd4cadba2e5804aa0569c24c7778f062b23478f97b35d88a1f611faaf0b756a113a07b3780fc15573f9aabace7e4aef0e48c922ac398cb315ea3a33ec4a90ca6eb5cdac03b6cb77e653b34827fc6c20d630f03b436e53fffad2d0d897840828110eebeef380b514cf2ba46d9390a8447ee4ed80729447d50021f4251fb3130bace1afcf09999fd10cf1d9e9c623325: 
+        dakulonline_com_b1ba2_23325_1775915173_660e0ad37b97fc13466f601ed15b87c4: ~
+      c7be1422be35a43567bb2a1985bbeb8752d5d7e5a2e98e7c7da7f95aa7f52ee249066e644e829a63c7f714e6792dd6e202537ffd611ae213d0a4377bb7cd0f98abc78b873f9469053672618f66f96f278d06ce6bc58e5c487f70e251082a6dba4cdfa373ad08537ea82b7841e5c65ec7c6981660f3936b7404eb866c7fa0ea24f97f860d6764438e6f884df6ea6c0517cffcc83cc5e0d7159f1b105711f691a3edb1a31ac1dd6aff629ce513d19aa117f14d028cb99c166e303670e94d25fa5bef9a3e372dd2abe4c0a4668da0bbdac41058027626148e5fe2c0d5b31de65cd619bb19d354f96ba63afd97685746a271428dce8b047c0e7c4122482f6d1a575d: 
+        autodiscover_dakulonline_com_c7be1_a575d_1752156805_d6b43dbb69caf54dec95878e9ab8a2bb: ~
+    subject.commonName: 
+      autodiscover.dakulonline.com: 
+        autodiscover_dakulonline_com_c7be1_a575d_1752156805_d6b43dbb69caf54dec95878e9ab8a2bb: ~
+      dakulonline.com: 
+        dakulonline_com_b1ba2_23325_1775915173_660e0ad37b97fc13466f601ed15b87c4: ~
+uniques: 
+  certificate: 
+    friendly_name: 
+      Cert for “dakulonline.com”: dakulonline_com_b1ba2_23325_1775915173_660e0ad37b97fc13466f601ed15b87c4
+      Cert for “dakulonline.com” 1744384319.0: autodiscover_dakulonline_com_c7be1_a575d_1752156805_d6b43dbb69caf54dec95878e9ab8a2bb
+  key: 
+    friendly_name: 
+      Key for “dakulonline.com”: b1ba2_23325_3c51027bbf5f44310edaaec61416efa1
+      Key for “dakulonline.com” 1744384319.0: c7be1_a575d_bc4d44d6f150cab3717c9cd9a42b91c4
+    modulus:ecdsa_curve_name:ecdsa_public: 
+      b1ba2c75fe3c608ace72f43cfc98a9daf80fb11bd051ad15d936e2b614681e833f6407564a09217116bf7b971230ca27e0577a350e469dfe6da979b42d41a43efb6d451ea2a4b00bf4c0a0d085435ea8ef3849bb86639eb8d4223da2f54cf7746c178ba3cf99074e111629aacb5d05bb04dd4cadba2e5804aa0569c24c7778f062b23478f97b35d88a1f611faaf0b756a113a07b3780fc15573f9aabace7e4aef0e48c922ac398cb315ea3a33ec4a90ca6eb5cdac03b6cb77e653b34827fc6c20d630f03b436e53fffad2d0d897840828110eebeef380b514cf2ba46d9390a8447ee4ed80729447d50021f4251fb3130bace1afcf09999fd10cf1d9e9c623325: b1ba2_23325_3c51027bbf5f44310edaaec61416efa1
+      c7be1422be35a43567bb2a1985bbeb8752d5d7e5a2e98e7c7da7f95aa7f52ee249066e644e829a63c7f714e6792dd6e202537ffd611ae213d0a4377bb7cd0f98abc78b873f9469053672618f66f96f278d06ce6bc58e5c487f70e251082a6dba4cdfa373ad08537ea82b7841e5c65ec7c6981660f3936b7404eb866c7fa0ea24f97f860d6764438e6f884df6ea6c0517cffcc83cc5e0d7159f1b105711f691a3edb1a31ac1dd6aff629ce513d19aa117f14d028cb99c166e303670e94d25fa5bef9a3e372dd2abe4c0a4668da0bbdac41058027626148e5fe2c0d5b31de65cd619bb19d354f96ba63afd97685746a271428dce8b047c0e7c4122482f6d1a575d: c7be1_a575d_bc4d44d6f150cab3717c9cd9a42b91c4

@@ -1,0 +1,22 @@
+[20-Dec-2024 08:37:10 America/Boise] PHP Fatal error:  Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 7.4.33. in /home1/buyonlk9/public_html/dakul/vendor/composer/platform_check.php on line 28
+[20-Dec-2024 08:37:10 America/Boise] PHP Fatal error:  Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 7.4.33. in /home1/buyonlk9/public_html/dakul/vendor/composer/platform_check.php on line 28
+[06-Mar-2025 01:54:13 America/Boise] PHP Fatal error:  Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 7.4.33. in /home1/buyonlk9/public_html/dakul/vendor/composer/platform_check.php on line 28
+[06-Mar-2025 01:54:13 America/Boise] PHP Fatal error:  Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 7.4.33. in /home1/buyonlk9/public_html/dakul/vendor/composer/platform_check.php on line 28
+[06-Mar-2025 01:54:26 America/Boise] PHP Fatal error:  Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.28. in /home1/buyonlk9/public_html/dakul/vendor/composer/platform_check.php on line 28
+[06-Mar-2025 01:54:27 America/Boise] PHP Fatal error:  Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.28. in /home1/buyonlk9/public_html/dakul/vendor/composer/platform_check.php on line 28
+[22-Mar-2025 20:05:01 UTC] PHP Fatal error:  Uncaught UnexpectedValueException: Writing to the log file failed: Write of 4538 bytes failed with errno=122 Disk quota exceeded
+The exception occurred while attempting to log: file_put_contents(): Write of 835 bytes failed with errno=122 Disk quota exceeded
+Context: {"exception":{}} in /home1/buyonlk9/public_html/dakul/vendor/monolog/monolog/src/Monolog/Handler/StreamHandler.php:186
+Stack trace:
+#0 /home1/buyonlk9/public_html/dakul/vendor/monolog/monolog/src/Monolog/Handler/RotatingFileHandler.php(110): Monolog\Handler\StreamHandler->write(Object(Monolog\LogRecord))
+#1 /home1/buyonlk9/public_html/dakul/vendor/monolog/monolog/src/Monolog/Handler/AbstractProcessingHandler.php(44): Monolog\Handler\RotatingFileHandler->write(Object(Monolog\LogRecord))
+#2 /home1/buyonlk9/public_html/dakul/vendor/monolog/monolog/src/Monolog/Logger.php(390): Monolog\Handler\AbstractProcessingHandler->handle(Object(Monolog\LogRecord))
+#3 /home1/buyonlk9/public_html/dakul/vendor/monolog/monolog/src/Monolog/Logger.php(645): Monolog\Logger->addRecord(Object(Monolog\Level), 'file_put_conten...', Array)
+#4 /home1/buyonlk9/public_html/dakul/vendor/laravel/framework/src/Illuminate/Log/Logger.php(184): Monolog\Logger->error('file_put_conten...', Array)
+#5 /home1/buyonlk9/public_html/dakul/vendor/laravel/framework/src/Illuminate/Log/Logger.php(97): Illuminate\Log\Logger->writeLog('error', 'file_put_conten...', Array)
+#6 /home1/buyonlk9/public_html/dakul/vendor/laravel/framework/src/Illuminate/Log/LogManager.php(681): Illuminate\Log\Logger->error('file_put_conten...', Array)
+#7 /home1/buyonlk9/public_html/dakul/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(317): Illuminate\Log\LogManager->error('file_put_conten...', Array)
+#8 /home1/buyonlk9/public_html/dakul/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(278): Illuminate\Foundation\Exceptions\Handler->reportThrowable(Object(ErrorException))
+#9 /home1/buyonlk9/public_html/dakul/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(730): Illuminate\Foundation\Exceptions\Handler->report(Object(ErrorException))
+#10 /home1/buyonlk9/public_html/dakul/vendor/laravel/framework/src/Illuminate/Foundation/Exceptions/Handler.php(650): Illuminate\Foundation\Exceptions\Handler->renderHttpException(Object(Symfony\Component\HttpKernel\Exception\HttpException))
+#11 /home1/buyonlk9/public_html/dakul/vendor/laravel/framework/src/Illuminate
